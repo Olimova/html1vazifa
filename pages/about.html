@@ -15,6 +15,10 @@
             padding-left: 16px;
             padding-right: 16px;
         }
+        .pin{
+            display: flex;
+            width: 300px;
+        }
     </style>
     <section class="container">
         <h3>Ta'lim</h3>
@@ -37,8 +41,9 @@
             <marquee behavior="" direction=""><mark>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam,
                     nihil!</mark></marquee>
         </p>
-        <div style="display: flex; gap:30px; width:min-content;">
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Unde quisquam aliquam voluptatibus corporis
+        <div>
+            <div class="pin" >
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Unde quisquam aliquam voluptatibus corporis
                 accusantium,
                 necessitatibus quibusdam at nulla doloremque itaque doloribus id nesciunt placeat <b>perferendis quaerat
                     voluptatem.</b>
@@ -49,8 +54,9 @@
                 deleniti <a href="#">nemo exercitationem enim earum</a> sed quia vitae dolore. Explicabo iure et dolore animi
                 possimus quia
                 consectetur adipisci cum, dolorum laborum?</p>
-                <div style="width: 300px; height: 300px;"><img src="./photo/school.jpg" alt="Harvard"></div>
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Unde quisquam aliquam voluptatibus corporis
+            </div>
+                <div style="flex: 1;"><img src="../photo/school.jpg" alt="Harvard"></div>
+                <div class="pin"><p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Unde quisquam aliquam voluptatibus corporis
                 accusantium,
                 necessitatibus quibusdam at nulla doloremque itaque doloribus id nesciunt placeat perferendis quaerat
                 voluptatem.
@@ -59,8 +65,7 @@
                 maxime quidem quo veritatis id, sequi officia natus <a href="#">iste debitis? Quas,</a> vel esse inventore laborum beatae saepe
                 et
                 deleniti nemo exercitationem enim earum sed quia vitae dolore. Explicabo iure et dolore animi possimus quia
-                consectetur adipisci cum, dolorum laborum?</p>
-                
+                consectetur adipisci cum, dolorum laborum?</p></div>
         </div>
     </section>
 </body>
